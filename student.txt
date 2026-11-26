@@ -1,5 +1,6 @@
 Name : Nektarios Mitsios
-University : Thomas 
+Middle Name : Thomas 
 Department: Τεχνικός Λογισμικού
 Years of Study: 1
 Interests: Programming, Technology, AI
+My Goal: Become a Software Developer
